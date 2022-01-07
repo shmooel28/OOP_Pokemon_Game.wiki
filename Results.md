@@ -1,1 +1,1 @@
-///
+![](https://github.com/shmooel28/OOP_Pokemon_Game/blob/master/src/game_photo/results.jpg)
